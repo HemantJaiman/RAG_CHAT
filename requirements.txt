@@ -1,0 +1,41 @@
+# Core RAG Dependencies
+streamlit==1.28.0
+langchain==0.0.335
+langchain-community==0.0.38
+chromadb==0.4.15
+sentence-transformers==2.2.2
+
+# Document Processing
+PyMuPDF==1.23.8  # PDF processing
+python-docx==0.8.11  # Word document processing
+openpyxl==3.1.2  # Excel processing
+python-pptx==0.6.23  # PowerPoint processing
+
+# LLM Integration
+transformers==4.35.2
+torch==2.1.1
+accelerate==0.24.1
+bitsandbytes==0.41.3.post2
+
+# Text Processing
+tiktoken==0.5.1
+nltk==3.8.1
+spacy==3.7.2
+
+# Vector Operations
+numpy==1.24.3
+faiss-cpu==1.7.4
+
+# Utilities
+python-dotenv==1.0.0
+requests==2.31.0
+tqdm==4.66.1
+pydantic==2.5.0
+
+# Development and Testing
+pytest==7.4.3
+black==23.11.0
+flake8==6.1.0
+
+# Optional: For better GPU support (uncomment if using CUDA)
+# torch==2.1.1+cu118 --extra-index-url https://download.pytorch.org/whl/cu118
